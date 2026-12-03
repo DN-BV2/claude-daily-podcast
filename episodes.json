@@ -328,5 +328,18 @@
   "source_name": "Malcolm Werchota",
   "source_format": "Podcast \"Das KI-Kochbuch mit Malcolm Werchota\", Folge #156 (\"Die Schwachstellen-Flut, Teil 2\")",
   "source_url": "https://podcasts.apple.com/us/podcast/156-die-schwachstellen-flut-teil-2-die-ki-findet-die/id1823558282?i=1000798633553"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Claude Ship – wenn Agenten deine Pull Requests prüfen, reparieren und freigeben",
+  "description": "Achtundzwanzigste Folge: Deep-Dive zu Claude Ship (Code Review mit den Stufen Quick, Standard und Deep, PR Steward, Claude Approvals mit .claude/approvals.yml im Beobachtungsmodus, /ship-Kommando, Einrichtung, Abrechnung und Sicherheitsgrenzen) mit Beispielen aus dem KMU-IT-Alltag, News-Rundschau zu Projekten in Claude Code für Team-Pläne (Standard ab 9. Dezember), Claude auf der Apple Watch und Claude on-premises über AWS, OpenAIs Assistent Dots und Modell-Abschaltungen am 11. Dezember, stillen Gemini-Modell-Umleitungen und Preisänderungen, Cursor wird Grok Build, Ende der Übergangsfrist für Art. 50 Abs. 2 EU AI Act sowie der Experis-Studie \"Scaling AI Securely\" zum Schweizer KI-Paradox, ein Blick auf KI in Forschung und Wissenschaft (Google DeepMinds offenes Modell CellGemma, Grenzen und Prüfung KI-gestützter Entdeckungen) als grosses KI-Thema, sowie ein Praxis-Einblick von Christoph Magnussen zur Frage, wer noch versteht, was mit KI gebaut wird (Dark Code, Setup-Falle, Firma als Betriebssystem für Menschen und Agenten).",
+  "file": "episode-2026-12-03.mp3",
+  "size": 11362965,
+  "duration": "00:29:42",
+  "deep_dive_area": "GitHub",
+  "general_topic": "KI in Forschung und Wissenschaft",
+  "source_name": "Christoph Magnussen",
+  "source_format": "Podcast \"AI to the DNA\", Folge E27 (\"Alle bauen mit KI – aber wer versteht noch, was entsteht?\", mit Florian Baader, meinGPT)",
+  "source_url": "https://attd.fm/episodes/alle-bauen-mit-ki-aber-wer-versteht-noch-was-entsteht-florian-baader-ceo-meingpt"
  }
 ]
