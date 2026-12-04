@@ -341,5 +341,18 @@
   "source_name": "Christoph Magnussen",
   "source_format": "Podcast \"AI to the DNA\", Folge E27 (\"Alle bauen mit KI – aber wer versteht noch, was entsteht?\", mit Florian Baader, meinGPT)",
   "source_url": "https://attd.fm/episodes/alle-bauen-mit-ki-aber-wer-versteht-noch-was-entsteht-florian-baader-ceo-meingpt"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Artefakte als Desktop-Apps – wenn aus dem Chat ein Programm mit Computerzugriff wird",
+  "description": "Neunundzwanzigste Folge: Deep-Dive zum Installieren von Claude-Artefakten als Desktop-Apps auf Mac und Windows (Beta seit 24. November, Installation, die drei Berechtigungsstufen Default, App permissions und Full computer access, Updates und Deinstallation, Admin-Standards bei Team und Enterprise, Grenzen und Empfehlungen für KMU-Kunden), News-Rundschau zu Skills über MCP, Datei-Austausch mit Connectors und claude mcp add --web, OpenAIs Dots erstmals in der Schweiz, Googles offenem Medizinmodell MedGemma 2, dem seit 2. Dezember geltenden Nudifizierungs-Verbot im EU AI Act, dem Benchmark FrontierCS 2 und der Studie KMU Digital Pulse 2026, ein Blick auf Sprach-KI mit Echtzeit-Übersetzung und Transkription (Gemini 4 Live, MAI Transcribe 2.5, Datenschutz und Einstieg im KMU) als grosses KI-Thema, sowie ein Praxis-Einblick von Malcolm Werchota zur These, dass der Harness die eigentliche Arbeit ist.",
+  "file": "episode-2026-12-04.mp3",
+  "size": 11371125,
+  "duration": "00:29:44",
+  "deep_dive_area": "Cowork",
+  "general_topic": "Sprach-KI: Echtzeit-Übersetzung und Transkription",
+  "source_name": "Malcolm Werchota",
+  "source_format": "Podcast \"Das KI-Kochbuch mit Malcolm Werchota\", Folge #149 (\"Der Harness ist die Arbeit: Warum der Koch nicht der Punkt ist\")",
+  "source_url": "https://podcasts.apple.com/ch/podcast/149-der-harness-ist-die-arbeit-warum-der-koch-nicht/id1823558282?i=1000785402605"
  }
 ]
