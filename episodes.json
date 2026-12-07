@@ -354,5 +354,18 @@
   "source_name": "Malcolm Werchota",
   "source_format": "Podcast \"Das KI-Kochbuch mit Malcolm Werchota\", Folge #149 (\"Der Harness ist die Arbeit: Warum der Koch nicht der Punkt ist\")",
   "source_url": "https://podcasts.apple.com/ch/podcast/149-der-harness-ist-die-arbeit-warum-der-koch-nicht/id1823558282?i=1000785402605"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Claude im Griff – die neuen Admin-Werkzeuge für Team und Enterprise",
+  "description": "Dreissigste Folge: Deep-Dive zu den neuen Admin-Werkzeugen in Claude Team und Enterprise (Mobile-App-Sperre in drei Stufen, Sperre von Microsoft-Purview-Sensitivity-Labels, Auto-Connect für Connectors und seine Grenzen, Inference Hooks mit Dateiprüfung, Sonnet 4.6 verlässt am 8. Dezember die Modellauswahl, Checkliste für KMU-Kunden), News-Rundschau zu Microsoft 365 Copilot ohne M365-Abo und Connectors mit Schreibrechten, OpenAIs Dots für ChatGPT Plus und dem Aus für Custom GPTs, Googles neuer Einstellung gegen KI-Training mit Suchdaten sowie vom BACS bestätigten Cyberangriffen mit KI-Agenten in der Schweiz, ein Blick auf KI und Verschlüsselung (gemeinsame Erklärung von OpenAI und Anthropic zu Schwächen in der Kryptografie, Post-Quanten-Umstieg, Krypto-Inventar im KMU) als grosses KI-Thema, sowie ein Praxis-Einblick von Christoph Magnussen und Henning Fehrmann zur industriellen KI-Transformation und zur Kultur des Wissensteilens.",
+  "file": "episode-2026-12-07.mp3",
+  "size": 11813205,
+  "duration": "00:30:54",
+  "deep_dive_area": "Claude AI",
+  "general_topic": "KI und Verschlüsselung (Post-Quanten-Kryptografie)",
+  "source_name": "Christoph Magnussen",
+  "source_format": "Podcast \"AI to the DNA\", Folge E32 (\"Von der Giesserei zur KI-Plattform: Wie industrielle Transformation gelingt\", mit Henning Fehrmann, FEHRMANN Tech Group)",
+  "source_url": "https://attd.fm/episodes/von-der-giesserei-zur-ki-plattform-wie-industrielle-transformation-gelingt-henning-fehrmann-fehrmann-materialsx"
  }
 ]
