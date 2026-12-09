@@ -380,5 +380,18 @@
     "source_name": "Malcolm Werchota",
     "source_format": "Podcast \"Das KI-Kochbuch mit Malcolm Werchota\", Folge #153 (\"Der Computer sieht keinen Bildschirm. Und bucht trotzdem den Flug.\")",
     "source_url": "https://podcasts.apple.com/at/podcast/153-der-computer-sieht-keinen-bildschirm-und-bucht/id1823558282?i=1000790799169"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Ein Claude für alles – Chat und Cowork vereint, und warum Deepfakes jetzt Chefsache sind",
+    "description": "Zweiunddreissigste Folge: Deep-Dive zum vereinten Claude, in dem Chat und Cowork zu einem Einstiegspunkt verschmelzen (Standard für Team-Organisationen seit 1. Dezember, Ende der alten Variante am 1. Februar 2027, Admin-Stellschrauben unter Capabilities, Kosten, abgeschottete Cloud-Umgebungen, Export-Tipp), News-Rundschau zu Claude Design und Claude Science in Claude und Jared Kaplans Trainingskurve, OpenAIs Abschaltung von GPT-5 und o3 am 11. Dezember, Microsofts Copilot Credits, Gemini 4 Live sowie der Suissedigital-Warnung vor KI-gestützten Cyberangriffen auf KMU, ein Blick auf Deepfakes und synthetische Medien (Kennzeichnungspflicht nach Art. 50 AI Act, neues EU-Verbot seit 2. Dezember, Schutz vor Stimmen-Betrug) als grosses KI-Thema, sowie ein Praxis-Einblick von Christoph Magnussen und Victor Riparbelli zu interaktivem KI-Video.",
+    "file": "episode-2026-12-09.mp3",
+    "size": 11821653,
+    "duration": "00:30:51",
+    "deep_dive_area": "Cowork",
+    "general_topic": "Deepfakes und synthetische Medien (Kennzeichnung und Schutz)",
+    "source_name": "Christoph Magnussen",
+    "source_format": "Podcast \"AI to the DNA\", Folge E31 (\"The Future of AI Video Won't Look Like Video: Synthesia's Bet on Interactive AI\", mit Victor Riparbelli, Synthesia)",
+    "source_url": "https://attd.fm/episodes/the-future-of-ai-video-won-t-look-like-video-synthesia-s-bet-on-interactive-ai-victor-riparbelli-synthesia"
   }
 ]
