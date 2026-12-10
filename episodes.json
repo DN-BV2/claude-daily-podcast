@@ -393,5 +393,18 @@
     "source_name": "Christoph Magnussen",
     "source_format": "Podcast \"AI to the DNA\", Folge E31 (\"The Future of AI Video Won't Look Like Video: Synthesia's Bet on Interactive AI\", mit Victor Riparbelli, Synthesia)",
     "source_url": "https://attd.fm/episodes/the-future-of-ai-video-won-t-look-like-video-synthesia-s-bet-on-interactive-ai-victor-riparbelli-synthesia"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Projekte mit Koordinator – wenn Claude Arbeit auf parallele Threads verteilt, und warum lokale KI kein Ferrari sein muss",
+    "description": "Dreiunddreissigste Folge: Deep-Dive zu den neuen Projekten (Beta) in Claude mit Koordinator-Chat und parallelen Threads (Team-Standard seit 9. Dezember, Enterprise per Owner, Upgrade klassischer Projekte mit UPGRADE-NOTES, Grenzen beim Teilen, höherer Verbrauch, Tipps für gute Aufträge), News-Rundschau zu Anthropics neuen Schutzregeln gegen das Knacken von Verschlüsselung, Googles Nano Banana 3 und dem Gemini-Agenten in Workspace, Brad Smiths Appell für verbindliche KI-Gesetze, 531 Prompt-Injection-Domains gegen Coding-Agenten (Unit 42), Canva Cora und der AISI-Studie zur Überzeugungskraft von KI, ein Blick auf lokale KI und kleine Sprachmodelle (On-Device, NPUs, Datenschutz, AXA-Zahlen zu KI-Regeln in Schweizer KMU) als grosses KI-Thema, sowie ein Praxis-Einblick von Malcolm Werchota zu lokalen Open-Weight-Modellen und Sicherheitsgrundlagen.",
+    "file": "episode-2026-12-10.mp3",
+    "size": 11241165,
+    "duration": "00:29:31",
+    "deep_dive_area": "Claude AI",
+    "general_topic": "Lokale KI und kleine Sprachmodelle (On-Device, Open-Weight)",
+    "source_name": "Malcolm Werchota",
+    "source_format": "Podcast \"The AI Cookbook Show\" (englischsprachige Ausgabe von \"Das KI-Kochbuch\"), Folge #133 (\"A World Tour in Cybercrime, and How to Do It at Home\")",
+    "source_url": "https://podcasts.apple.com/ch/podcast/133-a-world-tour-in-cybercrime-and-how-to-do-it-at/id1823547405?i=1000789452155"
   }
 ]
