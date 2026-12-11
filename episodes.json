@@ -406,5 +406,18 @@
     "source_name": "Malcolm Werchota",
     "source_format": "Podcast \"The AI Cookbook Show\" (englischsprachige Ausgabe von \"Das KI-Kochbuch\"), Folge #133 (\"A World Tour in Cybercrime, and How to Do It at Home\")",
     "source_url": "https://podcasts.apple.com/ch/podcast/133-a-world-tour-in-cybercrime-and-how-to-do-it-at/id1823547405?i=1000789452155"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Git Worktrees und parallele Agenten – wenn jeder Agent seinen eigenen Schreibtisch bekommt, und wie KMU vom KI-Einzelkämpfer zur Strategie kommen",
+    "description": "Vierunddreissigste Folge: Deep-Dive zu Git Worktrees und parallelen Agenten in Claude Code (eigener Arbeitsordner und Branch pro Agent, Worktree-Fixes und fortsetzbare Workflows bis Version 2.1.345, REVIEW.md im lokalen Code-Review, Git-Provider-Einstellung für Cloud-Sitzungen, Übung in vier Schritten), News-Rundschau zu Dario Amodei als TIME Person of the Year, der neuen Explore-Seite in Claude, Googles Gemini Minis mit Claude-Modellen im Gemini-Agenten, Anthropics Studie zu Pretraining-Daten und Misalignment sowie Proton Lumo Code, ein Blick auf die KI-Einführung in KMU (Baggenstos-Umfrage via inside-it: Schatten-KI, Hürden Datenschutz und Integration, Rahmen, Anwendungsfälle, Kennzahlen) als grosses KI-Thema, sowie ein Praxis-Einblick von Christoph Magnussen und Statista-CEO Marc Berg zu KI-Einführung ohne Giesskanne, Evals und MCP-Servern.",
+    "file": "episode-2026-12-11.mp3",
+    "size": 11408157,
+    "duration": "00:29:57",
+    "deep_dive_area": "GitHub",
+    "general_topic": "KI-Einführung in KMU (Strategie statt Schatten-KI)",
+    "source_name": "Christoph Magnussen",
+    "source_format": "Podcast \"AI to the DNA\", Folge E25 (\"Von Google-Traffic zu MCP-Servern: Als Perplexity bei Statista anklopfte\", mit Marc Berg, Statista)",
+    "source_url": "https://attd.fm/episodes/von-google-traffic-zu-mcp-servern-als-perplexity-bei-statista-anklopfte-marc-berg-statista"
   }
 ]
