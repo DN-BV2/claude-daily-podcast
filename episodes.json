@@ -419,5 +419,18 @@
     "source_name": "Christoph Magnussen",
     "source_format": "Podcast \"AI to the DNA\", Folge E25 (\"Von Google-Traffic zu MCP-Servern: Als Perplexity bei Statista anklopfte\", mit Marc Berg, Statista)",
     "source_url": "https://attd.fm/episodes/von-google-traffic-zu-mcp-servern-als-perplexity-bei-statista-anklopfte-marc-berg-statista"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Plugins in Cowork – Skills, Connectors und Hooks als Paket fürs ganze Team, und wem der Kunde gehört, wenn KI-Agenten anrufen",
+    "description": "Fünfunddreissigste Folge: Deep-Dive zu Plugins in Cowork (Bündel aus Skills, Connectors, Agenten und Hooks, Installation über Customize, eigene Marketplaces, Admin-Verwaltung mit privatem GitHub-Repository, Stufen Required/Installed by default/Available/Not available, Sync nach Claude Code, Beispiel internes Geräte-Setup-Plugin), News-Rundschau zu Googles SynthID Detector mit C2PA-Unterstützung, Databricks Genie für die Finanzbranche, Plugins in der Gemini-App, einer UCL-Studie zu Radiologie mit KI sowie der Comparis-Umfrage zu Vertrauen in KI in der Schweiz, ein Blick auf KI im Kundenservice aus neuer Richtung (Kunden schicken eigene Agenten: Meta Muse mit Zendesk und HubSpot, Identität und Bestätigung über zweiten Kanal, maschinenlesbare Prozesse) als grosses KI-Thema, sowie ein Praxis-Einblick von Malcolm Werchota dazu, wem die Kundenbeziehung gehört, wenn Agenten den Kontakt übernehmen.",
+    "file": "episode-2026-12-14.mp3",
+    "size": 11178141,
+    "duration": "00:29:30",
+    "deep_dive_area": "Cowork",
+    "general_topic": "KI im Kundenservice (Kunden-Agenten und Kundenbeziehung)",
+    "source_name": "Malcolm Werchota",
+    "source_format": "Podcast \"The AI Cookbook\" (vormals \"Das KI-Kochbuch\"), Folge #135 (\"Who Owns Your Customer Now? Meta's Muse Writes to Your Bank\")",
+    "source_url": "https://podcasts.apple.com/ch/podcast/135-who-owns-your-customer-now-metas-muse-writes-to-your-bank/id1823547405?i=1000791919445"
   }
 ]
