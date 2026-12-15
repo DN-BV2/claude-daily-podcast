@@ -432,5 +432,18 @@
     "source_name": "Malcolm Werchota",
     "source_format": "Podcast \"The AI Cookbook\" (vormals \"Das KI-Kochbuch\"), Folge #135 (\"Who Owns Your Customer Now? Meta's Muse Writes to Your Bank\")",
     "source_url": "https://podcasts.apple.com/ch/podcast/135-who-owns-your-customer-now-metas-muse-writes-to-your-bank/id1823547405?i=1000791919445"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Claude Duet – der proaktive Arbeits-Agent, und wie KI Wissen aus Datensilos im Mittelstand befreit",
+    "description": "Sechsunddreissigste Folge: Deep-Dive zu Claude Duet, Anthropics eigenständigem, proaktivem Arbeits-Agenten (seit 10. Dezember ohne Warteliste in über 150 Ländern für Pro, Max, Ultra und Team, aber noch nicht im EWR, in Grossbritannien und der Schweiz; Mail, Kalender und über 15'000 Connectors, eigener virtueller Computer, Entwürfe und Bestätigungen, Prüf-Klassifikator, Vergleich mit geplanten Aufgaben in Cowork), News-Rundschau zu OpenAIs GPT-6.3 Astra, dem IETF-Entwurf Workload Authorization Grant für eigene Agenten-Ausweise, Claude Tag in Slack, dem GEM Switzerland zu KI bei Jungunternehmen und der Bundesrats-Strategie Digitale Schweiz 2027, ein Blick auf KI in Industrie und Mittelstand (wenig Daten, physik-informierte Modelle, Wissen aus Datensilos, Berechtigungen und Kultur, Aufhänger Black Forest Labs übernimmt mimic in Zürich) als grosses KI-Thema, sowie ein Praxis-Einblick von Christoph Magnussen und Henning Fehrmann zu KI als Führungsaufgabe und Werkstoffentwicklung von fünf Jahren auf fünf Tage.",
+    "file": "episode-2026-12-15.mp3",
+    "size": 11209077,
+    "duration": "00:29:18",
+    "deep_dive_area": "Claude AI",
+    "general_topic": "KI in Industrie und Mittelstand (Wissen aus Datensilos)",
+    "source_name": "Christoph Magnussen",
+    "source_format": "Podcast \"AI to the DNA\", Folge E32 (\"Von der Giesserei zur KI-Plattform: Wie industrielle Transformation gelingt\", mit Henning Fehrmann, FEHRMANN Tech Group)",
+    "source_url": "https://attd.fm/episodes/von-der-giesserei-zur-ki-plattform-wie-industrielle-transformation-gelingt-henning-fehrmann-fehrmann-materialsx"
   }
 ]
