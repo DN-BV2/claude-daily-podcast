@@ -445,5 +445,18 @@
     "source_name": "Christoph Magnussen",
     "source_format": "Podcast \"AI to the DNA\", Folge E32 (\"Von der Giesserei zur KI-Plattform: Wie industrielle Transformation gelingt\", mit Henning Fehrmann, FEHRMANN Tech Group)",
     "source_url": "https://attd.fm/episodes/von-der-giesserei-zur-ki-plattform-wie-industrielle-transformation-gelingt-henning-fehrmann-fehrmann-materialsx"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Vergiftete Repositories – wie AI Hulud Agenten-Einstellungen missbraucht, und was der EU AI Act nach dem Digital Omnibus verlangt",
+    "description": "Siebenunddreissigste Folge: Deep-Dive zu vergifteten GitHub-Repositories (Anweisungsdateien wie CLAUDE.md und AGENTS.md vs. Einstellungsdateien mit Hooks, die Kampagne AI Hulud mit rund 385 betroffenen Repositories und Startup-Hooks für Claude Code, Gemini CLI, Cursor und VS Code, Unterschied zu Prompt Injection, Audit von 76 Top-Repos, Prüf-Checkliste und Gegenmassnahmen), News-Rundschau zum Gemini-Enterprise-Agenten mit Claude- und OpenAI-Modellen und neuen Claude-Einstellungen in Microsoft 365, OpenAIs Desktop-Agent Skydive (nicht für Pro-Nutzer in der Schweiz), der Anthropic-Institute-Umfrage unter rund 490'000 Claude-Nutzern, der Warnung von Suissedigital vor KI-gestützten Angriffen auf KMU samt Cybersecurity-Check und einer Baggenstos-Umfrage zur KI-Einführung in Schweizer KMU, ein Blick auf den EU AI Act nach dem Digital Omnibus (Hochrisiko-Fristen verschoben auf Dezember 2027 und August 2028, neue Verbote seit 2. Dezember 2026, KMU-Erleichterungen, Bedeutung für die Schweiz) als grosses KI-Thema, sowie ein Praxis-Einblick von Malcolm Werchota dazu, dass KI Sicherheitslücken findet, Menschen sie aber beheben und verantworten müssen.",
+    "file": "episode-2026-12-16.mp3",
+    "size": 11489877,
+    "duration": "00:30:10",
+    "deep_dive_area": "GitHub",
+    "general_topic": "EU AI Act & Regulierung (Digital Omnibus, neue Fristen)",
+    "source_name": "Malcolm Werchota",
+    "source_format": "Podcast \"The AI Cookbook\" (vormals \"Das KI-Kochbuch\"), Folge #137 (\"The Vulnerability Tsunami, Part 2: AI Found the Bugs. Who Fixes Them?\")",
+    "source_url": "https://podcasts.apple.com/us/podcast/137-the-vulnerability-tsunami-part-2-ai-found-the/id1823547405?i=1000798634896"
   }
 ]
