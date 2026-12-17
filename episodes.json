@@ -458,5 +458,18 @@
     "source_name": "Malcolm Werchota",
     "source_format": "Podcast \"The AI Cookbook\" (vormals \"Das KI-Kochbuch\"), Folge #137 (\"The Vulnerability Tsunami, Part 2: AI Found the Bugs. Who Fixes Them?\")",
     "source_url": "https://podcasts.apple.com/us/podcast/137-the-vulnerability-tsunami-part-2-ai-found-the/id1823547405?i=1000798634896"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Delegieren in Cowork – mit den vier Z vom Prompt zum Arbeitsauftrag, und was die Zürcher Studie über KI und Arbeitslosigkeit zeigt",
+    "description": "Achtunddreissigste Folge: Deep-Dive zum Delegieren in Cowork (Unterschied Chat vs. Arbeitsauftrag, das Raster der vier Z – Ziel, Zutaten, Zuschnitt, Zwischenhalt –, Beispiel Notebook-Setup-Checkliste, Aufgabenliste und Annahmen prüfen, Advocatus Diaboli, Feedback am Ergebnis, gute geplante Aufgaben, Einstellung von Dispatch am 11. Dezember), News-Rundschau zu Claude Design direkt in Claude und dem Auto-Modellrouter für Claude Enterprise, ChatGPT legt Chat und Work zusammen, Microsofts neuer Admin-Einstellung zu KI-Unterauftragsverarbeitern (Standard ab 21. Januar 2027, Grok in Copilot) und Mail-Freigaben in Copilot Cowork, Copilot Code Review mit Stufe Adaptive, dem Accenture-Barometer (Schweiz Rang 2 in Europa) und dem Aufruf des Swiss IT Magazine für KI-Projekte aus KMU, ein Blick auf KI und Arbeitsmarkt anhand der UZH/KOF-Studie Generative AI and Unemployment (0,8 Prozentpunkte mehr Arbeitslosigkeit in elf Branchen, Hochschulabsolventen besonders betroffen, Einschränkungen, Forderungen von swissAI) als grosses KI-Thema, sowie ein Praxis-Einblick von Christoph Magnussen und Rasmus Rothe dazu, dass das Führen von KI-Agenten ähnliche Fähigkeiten braucht wie das Führen von Menschen.",
+    "file": "episode-2026-12-17.mp3",
+    "size": 11180853,
+    "duration": "00:29:43",
+    "deep_dive_area": "Cowork",
+    "general_topic": "KI und Arbeitsmarkt (UZH/KOF-Studie zu generativer KI und Arbeitslosigkeit in der Schweiz)",
+    "source_name": "Christoph Magnussen",
+    "source_format": "Podcast \"AI to the DNA\", Folge E29 (\"Vom Sprachmodell zur autonomen KI: Was technologisch und wirtschaftlich auf uns zukommt\", mit Dr. Rasmus Rothe, Merantix Capital)",
+    "source_url": "https://attd.fm/episodes/vom-sprachmodell-zur-autonomen-ki-was-technologisch-und-wirtschaftlich-auf-uns-zukommt-dr-rasmus-rothe-merantix-capital"
   }
 ]
