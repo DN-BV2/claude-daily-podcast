@@ -484,5 +484,18 @@
     "source_name": "Malcolm Werchota",
     "source_format": "Podcast \"Das KI-Kochbuch mit Malcolm Werchota\", Folge #157 (\"Haben wir den Mut? Zehn Tage in Chinas KI-Firmen und was das für eure Firma heisst\")",
     "source_url": "https://www.podcast.de/episode/712773028/157-haben-wir-den-mut-zehn-tage-in-chinas-ki-firmen-und-was-das-fuer-eure-firma-heisst"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Gestapelte Reviews in Claude Code – wie kleine Schichten Code-Prüfung wieder ehrlich machen, und warum Anthropic Forschung sperrt",
+    "description": "Vierzigste Folge: Deep-Dive zu gestapelten Branches und gestapelten Code-Reviews (Stacked Branches mit Graphite oder git-town, /code-review mit --stack und --comment in Claude Code 2.1.352, Befunde nach Branch gruppiert, Kleinigkeiten standardmässig ausgeblendet, Copilot-Schweregrad-Filter, Beispiel PowerShell-Setup-Skripte, vier Schritte zum Start), News-Rundschau zu Skills von MCP-Servern (Team/Enterprise standardmässig ab 21. Januar 2027), Auto-Modus mit serverseitigen Prüfungen ab 16. Februar 2027 und gespeicherten Logins bei Claude, OpenAIs Skydive (nicht in der Schweiz) und GPT-Live-1.2, Googles Gemini Helium und dem Gemini-Agenten für die Schweiz 2027, Microsofts vorgezogener Umstellung auf quantensichere Verschlüsselung, dem Galaxus-Test des Schweizer Modells Apertus und der HSLU/localsearch-Umfrage zur KI-Sichtbarkeit von KMU, ein Blick auf KI-Sicherheit und Dual-Use (Anthropics Kryptoanalyse-Sperre vom 8. Dezember, die umstrittene Pretraining-Sperre vom 18. Dezember, Kritik von Nvidia, Musk und Hugging Face, gestaffelter Zugang, Folgen für KMU und Post-Quanten-Inventar) als grosses KI-Thema, sowie ein Praxis-Einblick von Christoph Magnussen und Agata Nowicka dazu, wie man mit KI kritisch denkt statt durch KI.",
+    "file": "episode-2026-12-21.mp3",
+    "size": 11544189,
+    "duration": "00:30:25",
+    "deep_dive_area": "GitHub",
+    "general_topic": "KI-Sicherheit & Dual-Use (Forschungssperren bei Kryptografie und Pretraining)",
+    "source_name": "Christoph Magnussen",
+    "source_format": "Podcast \"AI to the DNA\", Folge E33 (\"Bigger Problems, Better AI Businesses: Why Founders Need a Moonshot Mindset\", mit Agata Nowicka, Moonshot Capital)",
+    "source_url": "https://attd.fm/episodes/bigger-problems-better-ai-businesses-why-founders-need-a-moonshot-mindset-agata-nowicka-moonshot-capital"
   }
 ]
