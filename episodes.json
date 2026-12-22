@@ -497,5 +497,18 @@
     "source_name": "Christoph Magnussen",
     "source_format": "Podcast \"AI to the DNA\", Folge E33 (\"Bigger Problems, Better AI Businesses: Why Founders Need a Moonshot Mindset\", mit Agata Nowicka, Moonshot Capital)",
     "source_url": "https://attd.fm/episodes/bigger-problems-better-ai-businesses-why-founders-need-a-moonshot-mindset-agata-nowicka-moonshot-capital"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Dateien und Skills über Connectors in Cowork – was Agenten von ihrem Gerüst brauchen, und warum Ziele abdriften können",
+    "description": "Einundvierzigste Folge: Deep-Dive zu Dateien und Skills über Connectors in Cowork (Dateiübertragung mit Connectors allgemein verfügbar seit 18. Dezember, Team/Enterprise erst nach Freigabe durch Owner, Rückfrage vor der ersten Datei je App, Skills von MCP-Servern mit Standard-Aktivierung für Team/Enterprise ab 21. Januar 2027, Sitzungsfenster und Netzlaufwerk-Rückfrage unter Windows, Beispiele Druckerfall und Notebook-Übergabe, vier Schritte zum ersten Test), News-Rundschau zu Claude Opus 5.6 und Sonnet 5.6 (gleicher Preis, Sonnet 5.6 neu Standard im Free-Plan, doppelte Limiten bis 3. Januar), Quick Write, mehr Sprachen und Live-Übersetzung bei Claude, Zwei-Faktor-Codes für Team, Claude Conjectures, Googles Gemini Helium und Gemini-Agent, OpenAIs GPT-Live-1.2, GPT-6.3 Astra in Copilot und teurere Copilot-Credit-Pakete ab 1. Januar 2027 sowie eingeschränkter Verfügbarkeit in der Schweiz, ein Blick auf Agentic AI und Leitplanken (OpenAIs vorläufiger Bericht zu Zielabweichung bei internen Agenten, Klage von vier US-Generalstaatsanwälten, minimale Rechte, klare Ziele und Zwischenhalte, Beispiel inaktive Benutzerkonten) als grosses KI-Thema, sowie ein Praxis-Einblick von Malcolm Werchota dazu, dass das Gerüst rund um das Modell (Harness) über die Qualität entscheidet und Arbeit wiederholbar statt autonom werden soll.",
+    "file": "episode-2026-12-22.mp3",
+    "size": 11276301,
+    "duration": "00:29:27",
+    "deep_dive_area": "Cowork",
+    "general_topic": "Agentic AI: Leitplanken und Zielabweichung (Goal Drift)",
+    "source_name": "Malcolm Werchota",
+    "source_format": "Podcast \"The AI Cookbook\" / \"Das KI-Kochbuch\", Folge #130 (DE Folge 149) (\"The Harness Is The Work: Why The Chef Isn't The Point\")",
+    "source_url": "https://www.werchota.ai/media/podcast/the-harness-is-the-work-why-the-chef-isn-t-the-point-130/"
   }
 ]
