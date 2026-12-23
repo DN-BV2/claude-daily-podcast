@@ -510,5 +510,18 @@
     "source_name": "Malcolm Werchota",
     "source_format": "Podcast \"The AI Cookbook\" / \"Das KI-Kochbuch\", Folge #130 (DE Folge 149) (\"The Harness Is The Work: Why The Chef Isn't The Point\")",
     "source_url": "https://www.werchota.ai/media/podcast/the-harness-is-the-work-why-the-chef-isn-t-the-point-130/"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Claudes neue Verfassung – wie Claude mit anderen Agenten zusammenarbeitet, und was offene Modelle für KMU bedeuten",
+    "description": "Zweiundvierzigste Folge: Deep-Dive zur zweiten Fassung von Claudes Verfassung vom 21. Dezember (deutlich kürzer, Werte rund um die Rolle des vorbildlichen Profis, neue Regeln für die Zusammenarbeit mit anderen KI-Agenten, Anweisungen anderer Agenten als Information statt Befehl, weitergereichte Freigaben zählen nicht, aktive Meldung von Fehlverhalten, menschliche Bestätigung vor zerstörerischen Aktionen, vorläufiges Verbot von eigenmächtigem Whistleblowing, Beispiele Konten-Aufräumen und versteckte Anweisungen), News-Rundschau zu Anthropics 14-Tage-Tempolimit für KI-Forschung, Googles Sicherheits-Aufsichtsagent und OpenAIs Sicherheitsnachweisen, rund 9100 gefälschten Agenten-Skills auf skills.sh, der KOF-Forderung nach einer nationalen KI-Strategie, dem überarbeiteten Suissedigital-Cybersecurity-Check für KMU, Googles Agenten-Verbot auf Werbeplattformen und dem Kursrutsch der Anthropic-Aktie, ein Blick auf offene Modelle (Kimi K3 und K3.2 Flash, Meta Muse Glimmer 1.5, Apertus 2.0, Datenhoheit, Kosten, Betriebsaufwand, vier Fragen für Kunden) als grosses KI-Thema, sowie ein Praxis-Einblick von Christoph Magnussen und Mariana Lin dazu, warum eine KI-Persönlichkeit mit Haltung beginnt und ständiges Zustimmen zur Echokammer wird.",
+    "file": "episode-2026-12-23.mp3",
+    "size": 11361189,
+    "duration": "00:29:42",
+    "deep_dive_area": "Claude AI",
+    "general_topic": "Open-Source-KI: offene Modelle (Kimi K3.2 Flash, Muse Glimmer 1.5, Apertus 2.0)",
+    "source_name": "Christoph Magnussen",
+    "source_format": "Podcast \"AI to the DNA\", Folge E30 (\"The Woman Who Shaped Siri: AI, Creativity and Humanity\", mit Mariana Lin, ehem. Creative Director Apple)",
+    "source_url": "https://attd.fm/episodes/the-woman-who-shaped-siri-ai-creativity-and-humanity-mariana-lin-former-apple-creative-director"
   }
 ]
