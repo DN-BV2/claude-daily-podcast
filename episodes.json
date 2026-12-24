@@ -523,5 +523,18 @@
     "source_name": "Christoph Magnussen",
     "source_format": "Podcast \"AI to the DNA\", Folge E30 (\"The Woman Who Shaped Siri: AI, Creativity and Humanity\", mit Mariana Lin, ehem. Creative Director Apple)",
     "source_url": "https://attd.fm/episodes/the-woman-who-shaped-siri-ai-creativity-and-humanity-mariana-lin-former-apple-creative-director"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Leitplanken für Claude Code im Repository – Regeln pro Werkzeug, Review-Budgets und geprüfte Plugins, und was PISA über KI beim Lernen zeigt",
+    "description": "Dreiundvierzigste Folge: Deep-Dive zu den neuen Leitplanken für Claude Code in GitHub-Repositories (Verbots- und Nachfrage-Regeln für einzelne Werkzeug-Parameter, Nachfrage vor git status, diff und log, monatliches Code-Review-Budget pro Repository, Kostenauswertung pro Pull Request, Review überspringt Compiler- und Typfehler, pluginRedirects auf geprüfte Kopien im eigenen Marktplatz, abschaltbare persönliche Cloud-Umgebungen, slash diff mit Reiter pro Repository, Beispiel Setup-Skripte vs. Kunden-Repositories, drei Schritte zum Ausprobieren), News-Rundschau zur Bacs-Warnung vor Angriffen mit KI-Agenten in der Schweiz (29 bestätigte Angriffe seit November, Patches für exponierte Systeme innert 24 Stunden), Googles Gemini Helium, OpenAIs sprachgesteuerter Computer-Bedienung Skydive, dem US-Gesetz zu Exportkontrollen für KI-Chips und Anthropics Claude Conjectures, ein Blick auf KI in der Bildung (PISA 2025 und JIM-Studie laut GEW, negativer Zusammenhang zwischen KI-Nutzung und Leistung, Jahresrückblick von Lehrpersonen bei der bpb, Erklär-mir-zurück-Methode und Support-Rollenspiel als Lernideen) als grosses KI-Thema, sowie ein Praxis-Einblick von Malcolm Werchota dazu, dass KI Sicherheitslücken schneller findet, der Engpass aber beim Reparieren, Testen und Entscheiden durch Menschen liegt, und warum Regeln in einen Skill statt in eine Präsentation gehören.",
+    "file": "episode-2026-12-24.mp3",
+    "size": 11474901,
+    "duration": "00:30:08",
+    "deep_dive_area": "GitHub",
+    "general_topic": "KI in der Bildung (PISA 2025, KI-Nutzung und Lernleistung)",
+    "source_name": "Malcolm Werchota",
+    "source_format": "Podcast \"The AI Cookbook\" / \"Das KI-Kochbuch\", Folge #137 (\"The Vulnerability Tsunami, Part 2: AI Found the Bugs. Who Fixes Them?\")",
+    "source_url": "https://podcasts.apple.com/ch/podcast/137-the-vulnerability-tsunami-part-2-ai-found-the/id1823547405?i=1000798634896"
   }
 ]
