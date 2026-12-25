@@ -536,5 +536,18 @@
     "source_name": "Malcolm Werchota",
     "source_format": "Podcast \"The AI Cookbook\" / \"Das KI-Kochbuch\", Folge #137 (\"The Vulnerability Tsunami, Part 2: AI Found the Bugs. Who Fixes Them?\")",
     "source_url": "https://podcasts.apple.com/ch/podcast/137-the-vulnerability-tsunami-part-2-ai-found-the/id1823547405?i=1000798634896"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Die Cloud-Umgebung hinter Cowork – eigene Maschine, Netzwerkfreigaben und Genehmigungen, und warum KI im Spital an der Infrastruktur hängt",
+    "description": "Vierundvierzigste Folge: Deep-Dive zur Cloud-Umgebung hinter Cowork (eigene virtuelle Maschine pro Chat, Stopp nach Leerlauf mit verschlüsseltem Schnappschuss, Verfall nach 30 Tagen, vier Netzwerkstufen, Connector-Richtlinien und Genehmigungsstufen, Nutzungsauswertung, Fünf-Schritte-Checkliste für KMU, Ende der getrennten Chat- und Cowork-Erfahrung am 1. Februar 2027 und Export alter Aufgaben mit /export), News-Rundschau zu Claude Opus 5.6 und Sonnet 5.6, OpenAIs abgeschaltetem Testmodell EIM1, Microsofts auf Ende 2027 vorgezogener Post-Quanten-Frist, Metas Muse-Interessen für Instagram und Facebook und der Baggenstos-Umfrage zu KI in Schweizer KMU, ein Blick auf KI in der Medizin (Krankenhaus IT-Monitor 2026 von Roland Berger: 60 Prozent erwarten grossen Einfluss, nur 12 Prozent im Regelbetrieb, Personalmangel und Interoperabilität als Hürden; Studien zu Dokumentation, Mammografie und Entlassungsbriefen; Rostocker Studie zu Organisation als Erfolgsfaktor) als grosses KI-Thema, sowie ein Praxis-Einblick von Christoph Magnussen und Florian Baader zum Unternehmen als Betriebssystem für Menschen und Agenten, zur Setup-Falle und zu Dark Code.",
+    "file": "episode-2026-12-25.mp3",
+    "size": 11446005,
+    "duration": "00:30:05",
+    "deep_dive_area": "Cowork",
+    "general_topic": "KI in der Medizin (Spital: Krankenhaus IT-Monitor 2026, Dokumentation und Diagnostik)",
+    "source_name": "Christoph Magnussen",
+    "source_format": "Podcast \"AI to the DNA\", Folge E27 (\"Alle bauen mit KI – aber wer versteht noch, was entsteht?\", mit Florian Baader, CEO meinGPT)",
+    "source_url": "https://attd.transistor.fm/episodes/alle-bauen-mit-ki-aber-wer-versteht-noch-was-entsteht-florian-baader-ceo-meingpt"
   }
 ]
