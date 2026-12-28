@@ -549,5 +549,18 @@
     "source_name": "Christoph Magnussen",
     "source_format": "Podcast \"AI to the DNA\", Folge E27 (\"Alle bauen mit KI – aber wer versteht noch, was entsteht?\", mit Florian Baader, CEO meinGPT)",
     "source_url": "https://attd.transistor.fm/episodes/alle-bauen-mit-ki-aber-wer-versteht-noch-was-entsteht-florian-baader-ceo-meingpt"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Gespeicherte Logins in Claude – wer den Schlüssel hält, wenn der Agent sich für dich anmeldet, und wie viel Strom KI in der Schweiz braucht",
+    "description": "Fünfundvierzigste Folge: Deep-Dive zu gespeicherten Logins in Claude (Beta für bezahlte Pläne in den USA, zwei Modi: Fragen jedes Mal mit Passkey vs. Immer erlauben, verborgene Passwortfelder, Ablauf nach 90 Tagen, Sitzung im Cloud-Browser bis zu sieben Tage, Prompt Injection als Hauptrisiko, drei Portal-Gruppen für KMU und Offboarding-Punkt), News-Rundschau zur Debatte um ein zu strenges Claude Opus 5.6, OpenAIs Programm Voyager mit GPT-Ada, Mistral Discovery mit CERN als Partner, der BACS-Warnung über die Festtage (149 meldepflichtige Vorfälle im Dezember) und der Vernehmlassung zur Teilrevision des Datenschutzgesetzes, ein Blick auf KI und Energie (VSE/Deloitte-Studie: Rechenzentren könnten 2050 2,5 bis 7 TWh und bis zu 10 Prozent des Schweizer Stroms brauchen, Netz als Engpass, Abwärme und Akzeptanz) als grosses KI-Thema, sowie ein Praxis-Einblick von Malcolm Werchota zu Post-Quanten-Kryptografie: Schlösser aus Mathematik, Kosten bei den Besitzern alter Systeme wie VPN-Boxen und Fernwartung, und drei Fragen für Montag.",
+    "file": "episode-2026-12-28.mp3",
+    "size": 11571717,
+    "duration": "00:30:27",
+    "deep_dive_area": "Claude AI",
+    "general_topic": "KI und Energie (Rechenzentren und Stromverbrauch in der Schweiz, VSE/Deloitte-Studie)",
+    "source_name": "Malcolm Werchota",
+    "source_format": "Podcast \"The AI Cookbook\" / \"Das KI-Kochbuch\", Folge #139 (DE Folge 158) (\"Nobody Cracked Encryption. So Why Is Everybody Changing the Locks?\" / \"Niemand hat die Verschlüsselung geknackt. Warum tauschen dann alle die Schlösser?\")",
+    "source_url": "https://www.werchota.ai/media/podcast/nobody-cracked-encryption-so-why-is-everybody-changing-the-locks-139/"
   }
 ]
