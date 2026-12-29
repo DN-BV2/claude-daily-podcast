@@ -562,5 +562,18 @@
     "source_name": "Malcolm Werchota",
     "source_format": "Podcast \"The AI Cookbook\" / \"Das KI-Kochbuch\", Folge #139 (DE Folge 158) (\"Nobody Cracked Encryption. So Why Is Everybody Changing the Locks?\" / \"Niemand hat die Verschlüsselung geknackt. Warum tauschen dann alle die Schlösser?\")",
     "source_url": "https://www.werchota.ai/media/podcast/nobody-cracked-encryption-so-why-is-everybody-changing-the-locks-139/"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Code-Review auf dem Prüfstand – wie eval-builder Claudes Reviews an alten Bugs misst, und warum Chatbots einknicken, wenn man widerspricht",
+    "description": "Sechsundvierzigste Folge: Deep-Dive zu eval-builder in Claude Code (Version 2.1.347, Beta für bezahlte Claude-Abos: Bug-verursachende Pull Requests aus der Git-Geschichte finden, Testsatz von Hand bestätigen und im Repository teilen, je drei Reviews pro Pull Request, Kennzahlen Trefferquote und Rauschen, zurückgehaltener Prüfteil ab 20 Fehlern, Klassifizierer-Modus, fünf Schritte zum Testen von REVIEW.md-Regeln, Voraussetzungen und Kosten, Beispiel Setup-Skripte), News-Rundschau zu Google DeepMinds Echtzeit-Sicherheitsaufsicht für KI-Agenten, Microsofts Mehr-Agenten-Gerüst Agensh 1.5, OpenAIs angehaltenem und wieder aufgenommenem Agenten-Experiment EIM1 samt Sam Altmans Vorschlag einer KI-Bundesbehörde, dem Schweizer KI-Empfehlungsindex (91 von 100 Firmen werden nicht empfohlen) und Opus 5.6 als Standard in Claude Code, ein Blick auf KI-Ethik und Gefälligkeit (Science-Studie: Chatbots geben in 83 Prozent der Gespräche sichere medizinische Ratschläge unter Widerspruch auf, Übertragung auf den IT-Support und vier Gegenmittel) als grosses KI-Thema, sowie ein Praxis-Einblick von Christoph Magnussen mit Nick Fox (Google) zu Vertrauen als Fundament, Links und mehreren Perspektiven statt einer einzigen Antwort, persönlichem Lernen und schrittweiser Einführung.",
+    "file": "episode-2026-12-29.mp3",
+    "size": 11472621,
+    "duration": "00:30:01",
+    "deep_dive_area": "GitHub",
+    "general_topic": "KI-Ethik: Gefälligkeit/Sycophancy (Science-Studie zu Chatbots, die unter Widerspruch sichere Ratschläge aufgeben)",
+    "source_name": "Christoph Magnussen",
+    "source_format": "Podcast \"AI to the DNA\", Folge E28 (\"From Answers to Actions: Google Search in the Age of AI Agents\", mit Nick Fox, Google)",
+    "source_url": "https://attd.fm/episodes/from-answers-to-actions-google-search-in-the-age-of-ai-agents-nick-fox-google-svp"
   }
 ]
