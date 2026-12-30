@@ -575,5 +575,18 @@
     "source_name": "Christoph Magnussen",
     "source_format": "Podcast \"AI to the DNA\", Folge E28 (\"From Answers to Actions: Google Search in the Age of AI Agents\", mit Nick Fox, Google)",
     "source_url": "https://attd.fm/episodes/from-answers-to-actions-google-search-in-the-age-of-ai-agents-nick-fox-google-svp"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Dispatch geht, Cowork läuft in der Cloud – was du jetzt sichern musst, und warum Datenschutz durch Verstecken nicht mehr reicht",
+    "description": "Siebenundvierzigste Folge: Deep-Dive zum Ende von Dispatch in Claude Cowork (eingestellt am 11. Dezember 2026, über Dispatch geplante Aufgaben laufen nicht mehr, Cowork läuft jetzt in der Cloud und ist von Web, Desktop und Handy aus steuerbar, lokale Dateien und Computersteuerung nur bei geöffneter Desktop-App, Export von Gedächtnis, Chats und Aufgabenliste innerhalb von rund 30 Tagen, Vier-Schritte-Checkliste, Ende der getrennten Erfahrung am 1. Februar 2027, Voraussetzung Cloud-Code-Ausführung, Einschränkungen und Beispiele aus dem KMU-Alltag), News-Rundschau zu GPT-6.3 Astra, Claude Opus 5.6 und Sonnet 5.6 in Microsoft Foundry, GitHub Copilot und Copilot (Zustimmung zur Datenaufbewahrung bei Opus 5.6), Anthropics eingeräumtem Betrugspräventions-Test in Claude Desktop, Chinas Entwurf eines umfassenden KI-Gesetzes mit 81 Artikeln, KI-Workflows in SharePoint ab Januar (Copilot Credits) und dem Rekordjahr bei Schweizer Firmengründungen, ein Blick auf Datenschutz im KI-Zeitalter (Vernehmlassung zur DSG-Teilrevision bis 2. April 2027, gerichtliche Überprüfung von EDÖB-Entscheiden, Anerkennung des Schweizer Datenschutzniveaus, DSG gilt direkt für KI, EDÖB/privatim-Leitfaden zu KI und Deepfakes bei Wahlen, Treuhand-Szenario) als grosses KI-Thema, sowie ein Praxis-Einblick von Malcolm Werchota: Angreifer mit KI suchen Seitentüren statt Mauern, pseudonymisierte Daten sind nicht anonym, Sicherheit als Daueraufgabe und sein Dreischritt Tür bewachen, Tresor verkleinern, Werkstatt öffnen.",
+    "file": "episode-2026-12-30.mp3",
+    "size": 11870805,
+    "duration": "00:31:05",
+    "deep_dive_area": "Cowork",
+    "general_topic": "KI und Datenschutz (DSG-Teilrevision, Vernehmlassung bis April 2027, EDÖB-Leitfaden zu KI und Deepfakes)",
+    "source_name": "Malcolm Werchota",
+    "source_format": "Podcast \"The AI Cookbook\" / \"Das KI-Kochbuch\", Folge #140 (DE Folge 159) (\"Privacy by Hiding Is Over. Your Data Is Already Out There. Use It.\" / \"Datenschutz durch Verstecken ist vorbei\")",
+    "source_url": "https://www.werchota.ai/media/podcast/privacy-by-hiding-is-over-your-data-is-already-out-there-use-it-140/"
   }
 ]
