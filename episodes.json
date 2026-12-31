@@ -588,5 +588,18 @@
     "source_name": "Malcolm Werchota",
     "source_format": "Podcast \"The AI Cookbook\" / \"Das KI-Kochbuch\", Folge #140 (DE Folge 159) (\"Privacy by Hiding Is Over. Your Data Is Already Out There. Use It.\" / \"Datenschutz durch Verstecken ist vorbei\")",
     "source_url": "https://www.werchota.ai/media/podcast/privacy-by-hiding-is-over-your-data-is-already-out-there-use-it-140/"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Claude Opus 5.6 und Sonnet 5.6 im Alltag – gründlicher, günstiger, mit Schutzschranken, und warum KI-Anbieter selbst zur Zielscheibe werden",
+    "description": "Achtundvierzigste Folge: Deep-Dive zu Claude Opus 5.6 und Sonnet 5.6 (Release am 21. Dezember, gewissenhafteres Arbeiten und Selbstprüfung bei Opus zum gleichen Preis, Sonnet 5.6 als neues Standardmodell im Free-Plan, Preise 4/20 bzw. 2/10 Dollar pro Million Tokens, Fast Mode, Benchmarks wie FrontierCode 2.0 und AutomationBench, Denken immer eingeschaltet, Klassifizierer mit Umleitung auf Vorgängermodelle, 30 Tage Datenaufbewahrung für Self-Serve, Claude Duet und Claude 3D Builds, Feiertagsaktion bis 3. Januar, Daumenregel Sonnet vs. Opus im Support), News-Rundschau zum entfernten Betrugspräventions-Test Umber Finch in Claude Desktop, zur Datenaufbewahrung bei Opus 5.6, zu den Jahresend-Botschaften von Satya Nadella und Mustafa Suleyman, zu OpenAIs Chip-Plänen und der Oracle-Finanzierung sowie zu Schweizer KI-Zahlen (EY-Umfrage via SECO KMU-Portal), ein Blick auf KI und Cybersicherheit aus Sicht der Anbieter (Code-Diebstahl bei Gemini 4, abgewehrte Angriffe bei Anthropic, Destillation, Agenten als Angriffsfläche, drei Ebenen Anbieter/Anbindung/Menschen) als grosses KI-Thema, sowie ein Praxis-Einblick von Christoph Magnussen zu Cyberabwehr-Basics gegen KI-Angriffe: eigene Passwörter, Passwort-Manager, Passkeys, Geräteverwaltung, Single Sign-on, begrenzte Agenten-Rechte, Umgang mit Schatten-KI und Codewörter gegen Deepfakes.",
+    "file": "episode-2026-12-31.mp3",
+    "size": 11394285,
+    "duration": "00:29:49",
+    "deep_dive_area": "Claude AI",
+    "general_topic": "KI und Cybersicherheit (Angriffe auf KI-Anbieter: Gemini-4-Code-Diebstahl, Destillation, Agenten als Angriffsfläche)",
+    "source_name": "Christoph Magnussen",
+    "source_format": "YouTube-Video \"Knackt KI jetzt alles? Diese Basics helfen gegen CYBERANGRIFFE!\" (28.12.2026, zusammengefasst von kiheute.ch)",
+    "source_url": "https://www.youtube.com/watch?v=E6tQ2bF_ECE"
   }
 ]
