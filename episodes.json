@@ -601,5 +601,18 @@
     "source_name": "Christoph Magnussen",
     "source_format": "YouTube-Video \"Knackt KI jetzt alles? Diese Basics helfen gegen CYBERANGRIFFE!\" (28.12.2026, zusammengefasst von kiheute.ch)",
     "source_url": "https://www.youtube.com/watch?v=E6tQ2bF_ECE"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Git-Grundlagen zum Jahresstart – Commits, Branches, Pull Requests und Konflikte, und warum Chips zur Machtfrage werden",
+    "description": "Neunundvierzigste Folge: Deep-Dive zu den GitHub-Grundlagen (Git vs. GitHub, Repository, Commit, Branch, Pull Request, Merge, Merge-Konflikte, Push und Pull, gitignore und keine Geheimnisse im Repo, Schutz des Hauptzweigs, neue GitHub-Verbindung für Claude Code in Cloud-Sitzungen über eine Webseite statt ablaufender Tokens, Hinweise bei neuen Commits im PR, Plugins aus Git-Adressen, Übungs-Repo als Jahresstart-Tipp), News-Rundschau zu Anthropics Entschuldigung nach der Geräteprüfung in Claude Desktop, den Berichten über SpaceX und Grok-Destillation mit Claude, kostenpflichtigen KI-Funktionen in Notepad und Paint, dem New Yorker RAISE Act ab 1. Januar, eidesstattlichen Erklärungen von Forschenden gegen OpenAI und Anthropic sowie dem Schweizer Fahrplan zur KI-Regulierung (Vernehmlassung im Frühjahr 2027), ein Blick auf KI und Geopolitik (Export Controls Modernization Act of 2026, Cloud-Zugriff und Chip-Sicherheitsmechanismen, höhere Bussen, Microsofts eigener Chip Maia 200, Folgen für Preise, Datenstandort und Abhängigkeiten) als grosses KI-Thema, sowie ein Praxis-Einblick von Malcolm Werchota zu seinen zehn Tagen in chinesischen KI-Firmen: Firma plus KI versus KI plus und drei Fragen für den Jahresstart.",
+    "file": "episode-2027-01-01.mp3",
+    "size": 11196189,
+    "duration": "00:29:32",
+    "deep_dive_area": "GitHub",
+    "general_topic": "KI und Geopolitik (Chip-Exportkontrollen: Export Controls Modernization Act 2026, eigene Chips wie Maia 200)",
+    "source_name": "Malcolm Werchota",
+    "source_format": "Podcast \"Das KI-Kochbuch\" / \"The AI Cookbook\", Folge 157 (EN #138) \"Haben wir den Mut? Zehn Tage in Chinas KI-Firmen und was das für eure Firma heisst\" (9.12.2026)",
+    "source_url": "https://www.werchota.ai/media/podcast/do-we-have-the-courage-10-days-inside-china-s-ai-companies-and-what-it-m-138/"
   }
 ]
